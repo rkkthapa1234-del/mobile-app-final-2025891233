@@ -1,7 +1,8 @@
 # Yummy Book (Recipe Explorer)
 
-- **Name:** YOUR NAME
-- **Student ID:** YOUR STUDENT ID
+- **Name:** Thapa Ronish
+- **Student ID:** 2025891233
+- 
 - **App name:** Yummy Book
 - **Flutter version:** PASTE THE FIRST LINE OF `flutter --version` HERE
 
